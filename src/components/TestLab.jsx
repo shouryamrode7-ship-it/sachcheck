@@ -18,6 +18,7 @@ function Stat({ label, value, hint }) {
 
 export default function TestLab() {
   const { rows, tp, fp, tn, fn, ms } = useMemo(() => {
+    // eslint-disable-next-line react-hooks/purity
     const t0 = performance.now()
     const rows = DATASET.map((item) => {
       const r = analyze(item.text)
@@ -31,6 +32,8 @@ export default function TestLab() {
         flags: r.findings.filter((f) => f.weight > 0).map((f) => en.findings[f.id].title),
       }
     })
+
+    // eslint-disable-next-line react-hooks/purity
     const ms = performance.now() - t0
     const count = (label, flagged) => rows.filter((r) => r.label === label && r.flagged === flagged).length
     return { rows, tp: count('scam', true), fp: count('genuine', true), tn: count('genuine', false), fn: count('scam', false), ms }
