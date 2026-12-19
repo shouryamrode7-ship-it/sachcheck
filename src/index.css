@@ -7,10 +7,16 @@
 
 @theme {
   --font-sans: "Hind", system-ui, sans-serif;
-  --color-indigo-50: #eef1fb;
-  --color-indigo-700: #2540a8;
-  --color-indigo-800: #1c3280;
-  --color-indigo-900: #14213d;
+  --color-indigo-50: #EAF5ED;
+  --color-indigo-100: #D5EBDB;
+  --color-indigo-200: #B3D9BE;
+  --color-indigo-300: #86C098;
+  --color-indigo-400: #4F9A6B;
+  --color-indigo-500: #2F7D4F;
+  --color-indigo-600: #1F6B45;
+  --color-indigo-700: #1B5E3B;
+  --color-indigo-800: #154A2F;
+  --color-indigo-900: #12301F;
 }
 
 html {
@@ -18,8 +24,8 @@ html {
 }
 
 body {
-  background: #f3f5f8;
-  color: #14213d;
+  background: #F1F7F2;
+  color: #12301F;
   line-height: 1.6;
 }
 
@@ -48,7 +54,7 @@ h1 {
 }
 
 :focus-visible {
-  outline: 3px solid #2540a8;
+  outline: 3px solid #1B5E3B;
   outline-offset: 2px;
 }
 
