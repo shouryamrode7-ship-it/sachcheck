@@ -1,1 +1,60 @@
 @import "tailwindcss";
+@import "@fontsource/hind/400.css";
+@import "@fontsource/hind/500.css";
+@import "@fontsource/hind/600.css";
+@import "@fontsource/hind/700.css";
+@import "@fontsource/rozha-one/400.css";
+
+@theme {
+  --font-sans: "Hind", system-ui, sans-serif;
+  --color-indigo-50: #eef1fb;
+  --color-indigo-700: #2540a8;
+  --color-indigo-800: #1c3280;
+  --color-indigo-900: #14213d;
+}
+
+html {
+  font-size: 17px;
+}
+
+body {
+  background: #f3f5f8;
+  color: #14213d;
+  line-height: 1.6;
+}
+
+h1 {
+  font-family: "Rozha One", Georgia, serif;
+  font-weight: 400 !important;
+  font-synthesis: none;
+}
+
+.stamp {
+  font-family: "Rozha One", Georgia, serif;
+  font-synthesis: none;
+  transform: rotate(-3deg);
+  animation: stamp-in 260ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes stamp-in {
+  from {
+    opacity: 0;
+    transform: rotate(-10deg) scale(1.4);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(-3deg) scale(1);
+  }
+}
+
+:focus-visible {
+  outline: 3px solid #2540a8;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
