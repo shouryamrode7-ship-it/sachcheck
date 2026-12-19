@@ -39,7 +39,9 @@ function Slip({ text, ranges, numberOf }) {
         <mark className="bg-[#FFE45C] px-0.5 text-slate-900 underline decoration-slate-900 decoration-2 underline-offset-4">
           {text.slice(r.start, r.end)}
         </mark>
-        <sup className="ml-0.5 text-xs font-bold text-red-800">{noteLabel(r.nums)}</sup>
+        <span className="ml-1 inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-red-800 px-1.5 align-middle text-sm font-bold leading-none text-white">
+        {noteLabel(r.nums)}
+        </span>
       </span>
     )
     pos = r.end
