@@ -115,7 +115,7 @@ export default function Result({ t, lang, result, text }) {
           <ol className="divide-y divide-slate-300 border-y border-slate-300">
             {warnings.map((f, i) => (
               <li key={f.id} className="flex gap-3 py-4">
-                <span className="w-6 shrink-0 text-lg font-bold text-red-800">{i + 1}</span>
+               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-red-800 text-sm font-bold leading-none text-white">{i + 1}</span>
                 <div>
                   <h3 className="text-base font-semibold">{t.findings[f.id].title}</h3>
                   <p className="mt-1 text-base text-slate-700">{t.findings[f.id].text}</p>
