@@ -24,6 +24,11 @@ function mergeRanges(ranges, numberOf) {
   return out
 }
 
+function noteLabel(nums) {
+  const list = [...nums].sort((a, b) => a - b)
+  return list.length > 2 ? `${list[0]},${list[1]}+${list.length - 2}` : list.join(',')
+}
+
 function Slip({ text, ranges, numberOf }) {
   const parts = []
   let pos = 0
@@ -34,7 +39,7 @@ function Slip({ text, ranges, numberOf }) {
         <mark className="bg-[#FFE45C] px-0.5 text-slate-900 underline decoration-slate-900 decoration-2 underline-offset-4">
           {text.slice(r.start, r.end)}
         </mark>
-        <sup className="ml-0.5 text-xs font-bold text-red-800">{[...r.nums].sort((a, b) => a - b).join(',')}</sup>
+        <sup className="ml-0.5 text-xs font-bold text-red-800">{noteLabel(r.nums)}</sup>
       </span>
     )
     pos = r.end
