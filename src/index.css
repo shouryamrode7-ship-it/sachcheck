@@ -24,7 +24,7 @@ html {
 }
 
 body {
-  background: #F1F7F2;
+  background: #EAF5ED;
   color: #12301F;
   line-height: 1.6;
 }
@@ -54,7 +54,7 @@ h1 {
 }
 
 :focus-visible {
-  outline: 3px solid #1B5E3B;
+  outline: 3px solid #2F7D4F;
   outline-offset: 2px;
 }
 

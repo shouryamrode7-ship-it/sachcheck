@@ -45,7 +45,7 @@ export default function App() {
               type="button"
               aria-pressed={lang === code}
               onClick={() => setLang(code)}
-              className={`min-h-11 min-w-11 cursor-pointer rounded-md px-3 text-base font-medium ${lang === code ? 'bg-indigo-700 text-white' : 'text-slate-800 hover:bg-slate-100'}`}
+              className={`min-h-11 min-w-11 cursor-pointer rounded-md px-3 text-base font-medium ${lang === code ? 'bg-indigo-500 text-white' : 'text-slate-800 hover:bg-slate-100'}`}
             >
               {label}
             </button>
@@ -65,7 +65,7 @@ export default function App() {
             type="button"
             aria-pressed={view === id}
             onClick={() => setView(id)}
-            className={`min-h-11 cursor-pointer rounded-lg px-4 text-base font-semibold ${view === id ? 'bg-indigo-700 text-white' : 'text-slate-800 hover:bg-slate-100'}`}
+            className={`min-h-11 cursor-pointer rounded-lg px-4 text-base font-semibold ${view === id ? 'bg-indigo-500 text-white' : 'text-slate-800 hover:bg-slate-100'}`}
           >
             {label}
           </button>
@@ -91,7 +91,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => check()}
-                  className="inline-flex min-h-12 flex-1 cursor-pointer items-center justify-center gap-2 rounded-lg bg-indigo-700 px-5 text-lg font-semibold text-white hover:bg-indigo-800"
+                  className="inline-flex min-h-12 flex-1 cursor-pointer items-center justify-center gap-2 rounded-lg bg-indigo-500 px-5 text-lg font-semibold text-white hover:bg-indigo-600"
                 >
                   <Search aria-hidden="true" className="h-5 w-5" />
                   {t.check}
@@ -115,7 +115,7 @@ export default function App() {
                     key={s.label.en}
                     type="button"
                     onClick={() => { setText(s.text); check(s.text) }}
-                    className="min-h-11 cursor-pointer rounded-full border border-indigo-700 bg-white px-4 text-base text-indigo-900 hover:bg-indigo-50"
+                    className="min-h-11 cursor-pointer rounded-full border border-indigo-500 bg-white px-4 text-base text-indigo-900 hover:bg-indigo-50"
                   >
                     {s.label[lang]}
                   </button>
