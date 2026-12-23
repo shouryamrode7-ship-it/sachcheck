@@ -4,8 +4,12 @@ import { findLinks, analyzeUrl, LINK_WEIGHTS } from './url.js'
 // "Never share your OTP" is a safety warning, not a scam, so we skip matches near these words.
 const NEGATION = /\b(do not|don'?t|dont|never|not to|avoid|nahi|mat|kabhi na|na karein)\b|मत|कभी नहीं|न करें|नहीं करें|ना करें/i
 
+const BREAK = /[.,!?;।\n]/
+
 function isNegated(text, start, end) {
-  return NEGATION.test(text.slice(Math.max(0, start - 35), Math.min(text.length, end + 35)))
+  const before = text.slice(0, start).split(BREAK).at(-1)
+  const after = text.slice(end).split(BREAK)[0]
+  return NEGATION.test(before + text.slice(start, end) + after)
 }
 
 function levelFor(score) {
